@@ -2,74 +2,86 @@
 
 ## 🚀 Project Overview
 
-This project is a **Kanban-style To-Do List Dashboard** built using **React + Vite**.  
-It includes four interactive columns — **Backlog**, **In Progress**, **Review**, and **Done** — and supports **CRUD operations**, **drag & drop**, **pagination/infinite scroll**, **search**, and **React Query caching**.
+This project is a high-performance **Kanban-style To-Do Dashboard** built using **React + Vite**. It mimics professional tools like Jira, featuring a clean interface for managing tasks through different stages: **Backlog**, **In Progress**, **Review**, and **Done**.
 
+### 🌟 Key Enhancements Made
+*   **Modern UI Redesign:** Fully revamped styling using **Material UI (MUI)** with a premium, clean aesthetic.
+*   **Priority System:** Tasks now include color-coded priority badges (**High**, **Medium**, **Low**).
+*   **Smart Modals:** Fully custom "Add Task" and "Edit Task" modals with persistent states and sleek transitions.
+*   **Performance:** Integrated **Infinite Scroll** and optimized drag-and-drop mechanics.
 
 ---
+
 ## 🌐 Deployment
 
-Deployed via Vercel
+🔗 **Live Demo:** [View Main App](https://kanban-board-frontend-assessment.vercel.app/)
 
-🔗 Live Demo (Main App): https://kanban-board-frontend-assessment.vercel.app/
+🔗 **GitHub Repository:** [Source Code](https://github.com/mohamed-h-rabie/Kanban-board-Frontend-Assessment-)
 
+---
 
-🔗 GitHub Repository: https://github.com/mohamed-h-rabie/Kanban-board-Frontend-Assessment-
 ## 🧠 Features
 
-### 🖥️ Main Task — Kanban Board
+### 🖥️ Main Dashboard
+✅ **4-Column Workflow:** Backlog, In Progress, Review, and Done.  
+✅ **Full CRUD:** Create, read, update, and delete tasks seamlessly.  
+✅ **Advanced Drag & Drop:** Move tasks between columns with smooth animations (using `@hello-pangea/dnd`).  
+✅ **Infinite Scrolling:** Each column supports lazy-loading to handle large datasets efficiently.  
+✅ **Real-time Search:** Filter tasks instantly by title or description.  
+✅ **State Persistence:** Managed with **Zustand** for global state and **React Query** for server state/caching.  
+✅ **Responsive Design:** Optimized for Desktop, Tablet, and Mobile views.
 
-✅ Display tasks in **4 columns**: Backlog, In Progress, Review, and Done  
-✅ **Create, Update, and Delete** tasks  
-✅ **Drag and Drop** tasks between columns (smooth Jira-like animation)  
-✅ **Pagination** or **Infinite Scroll** in each column  
-✅ **Search** tasks by title or description  
-✅ **React Query Caching** for optimized API requests  
-✅ Fully **responsive** and **clean UI**
-
+---
 
 ## ⚙️ Tech Stack
 
 | Category | Tool |
 |-----------|------|
-| **Framework** | React (Vite) |
-| **State Management** | Zustand |
-| **Data Fetching** | React Query |
-| **UI Library** | Material UI |
-| **API** | json-server |
-
-| **Deployment** | Vercel |
+| **Frontend Framework** | React 19 (Vite) |
+| **Logic & State** | Zustand |
+| **Data Fetching** | React Query (TanStack) |
+| **Styling** | Material UI (MUI) 7 |
+| **Backend (Mock)** | json-server |
 
 ---
 
-## ⚡ Setup Instructions
+## ⚡ Deployment & Running Locally
 
 ### 🧱 Prerequisites
 
-Make sure you have installed:
+Ensure you have the following installed:
+- **Node.js** (v18+)
+- **npm**, **pnpm**, or **yarn**
 
-- Node.js (v18 or higher)
-- npm, yarn, or pnpm
-- json-server (for mock API)
+### 1️⃣ Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/mohamed-h-rabie/Kanban-board-Frontend-Assessment-.git
+
+# Navigate to project folder
+cd Kanban-board-Frontend-Assessment-
+
+# Install dependencies
+npm install
+```
+
+### 2️⃣ Run the Application
+
+To run the project properly, you need to start both the mock backend and the frontend:
+
+**Start Mock Server (Backend):**
+```bash
+npx json-server --watch db.json --port 4000
+```
+
+**Start Vite App (Frontend):**
+```bash
+npm run dev
+```
 
 ---
 
-### 1️⃣ Clone Repository
+## 🛡️ License
 
-```bash
-git clone https://github.com/your-username/kanban-dashboard.git
-cd kanban-dashboard
-
-then
-npm install
-# or
-pnpm install
-# or
-yarn install
-
-
-then Run server 
-npx json-server --watch db.json --port 4000
-then run client 
-npm run dev
-
+This project was built as part of a Frontend Developer Assessment.
