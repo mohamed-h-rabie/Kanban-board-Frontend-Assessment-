@@ -11,11 +11,10 @@ It includes four interactive columns — **Backlog**, **In Progress**, **Review*
 
 Deployed via Vercel
 
-🔗 Live Demo (Main App): https://jira-clone-delta-kohl.vercel.app/
+🔗 Live Demo (Main App): https://kanban-board-frontend-assessment.vercel.app/
 
 
-🔗 GitHub Repository: https://github.com/mohamed-h-rabie/jira-board-clone
----
+🔗 GitHub Repository: https://github.com/mohamed-h-rabie/Kanban-board-Frontend-Assessment-
 ## 🧠 Features
 
 ### 🖥️ Main Task — Kanban Board
